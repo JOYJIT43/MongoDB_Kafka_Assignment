@@ -1,0 +1,13 @@
+=== Confluent Cloud API key ===
+
+API key:
+JUBXTJJ2ADRGRUCM
+
+API secret:
+cfltkCMnIjvM+UmYmQ6Pzz2u0f5PomYMh5vtxmo2Uy6lICwYgtD6Ml13ElVn3OeA
+
+Resource:
+lkc-d21xmy
+
+Bootstrap server:
+pkc-l7pr2.ap-south-1.aws.confluent.cloud:9092

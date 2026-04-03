@@ -1,0 +1,19 @@
+=== Confluent Cloud API key ===
+
+API key:
+2ZY2OVLA5YGMYQBL
+
+API secret:
+cfltISKenk0jAq5528bogdEKDrHGbz7LwjyaR4gSvHKN8dK2j61d57D32sMQ1ntQ
+
+Resource scope:
+Schema Registry
+
+Environment:
+env-xkgv7k
+
+Resource:
+lsrc-6jgqmq
+
+Endpoint:
+https://psrc-1928ywr.ap-south-1.aws.confluent.cloud
